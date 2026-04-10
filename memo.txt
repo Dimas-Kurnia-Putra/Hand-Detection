@@ -1,0 +1,38 @@
+
+    # # ===== Thumbs Up =====
+    # if (ujung_jempol.y < ujung_telunjuk.y and
+    #     ujung_jempol.y < ujung_jariTengah.y and
+    #     ujung_jempol.y < ujung_jariManis.y and
+    #     ujung_jempol.y < ujung_kelingking.y):
+    #     return "Thumbs Up"
+    
+    # # ===== Index Up =====
+    # if (ujung_telunjuk.y < ujung_jempol.y and
+    #     ujung_telunjuk.y < ujung_jariTengah.y and
+    #     ujung_telunjuk.y < ujung_jariManis.y and
+    #     ujung_telunjuk.y < ujung_kelingking.y):
+    #     return "Index Up"
+
+    # # ===== Middle Up =====
+    # if (ujung_jariTengah.y < ujung_jempol.y and
+    #     ujung_jariTengah.y < ujung_telunjuk.y and
+    #     ujung_jariTengah.y < ujung_jariManis.y and
+    #     ujung_jariTengah.y < ujung_kelingking.y):
+    #     return "Middle Up"
+
+    # # ===== Ring Up =====
+    # if (ujung_jariManis.y < ujung_jempol.y and
+    #     ujung_jariManis.y < ujung_telunjuk.y and
+    #     ujung_jariManis.y < ujung_jariTengah.y and
+    #     ujung_jariManis.y < ujung_kelingking.y):
+    #     return "Ring Up"
+
+    # # ===== Pinky Up =====
+    # if (ujung_kelingking.y < ujung_jempol.y and
+    #     ujung_kelingking.y < ujung_telunjuk.y and
+    #     ujung_kelingking.y < ujung_jariTengah.y and
+    #     ujung_kelingking.y < ujung_jariManis.y):
+    #     return "Pinky Up"
+
+"path" 
+"C:\Program Files\Python312\python.exe" -m venv venvSS
